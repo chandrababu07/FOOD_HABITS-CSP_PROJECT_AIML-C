@@ -1,6 +1,6 @@
 # 🥗 FOOD HABITS – Community Service Project
 
-### Understanding Food Habits and Promoting Healthy Eating in Vidavalur Village
+ Understanding Food Habits and Promoting Healthy Eating in Vidavalur Village
 
 ![Project](https://img.shields.io/badge/Project-Community%20Service-green)
 ![HTML](https://img.shields.io/badge/HTML-5-orange)
@@ -28,7 +28,6 @@ A responsive and interactive website was developed to present the project journe
 ## 📊 Project Overview
 
 | Category | Details |
-|---|---|
 | Project Name | Food Habits |
 | Project Type | Community Service Project (CSP) |
 | Location | Vidavalur, SPSR Nellore, Andhra Pradesh |
@@ -40,10 +39,10 @@ A responsive and interactive website was developed to present the project journe
 
 ## ✨ Website Features
 
-### 1. Project Journey
+ 1. Project Journey
 A six-week timeline describing the activities, surveys, observations, and learning outcomes.
 
-### 2. Survey Findings
+ 2. Survey Findings
 Highlights eight major areas identified during the community study:
 
 - Unbalanced diets
@@ -55,7 +54,7 @@ Highlights eight major areas identified during the community study:
 - Cooking practices
 - Need for nutritional awareness
 
-### 3. Interactive Food Lab
+ 3 . Interactive Food Lab
 An educational section containing:
 
 - 🍽️ Balanced Plate Builder
@@ -64,13 +63,13 @@ An educational section containing:
 - 🧼 Food Hygiene Guide
 - 🧠 Nutrition Quiz
 
-### 4. Action Plan
+  4 . Action Plan
 Short-term and long-term recommendations to encourage healthy eating habits.
 
-### 5. Field Gallery
+ 5 . Field Gallery
 Photographs documenting household surveys, community interactions, Anganwadi visits, food markets, and other project activities.
 
-### 6. Student Details
+ 6 . Student Details
 Information about the students involved in the project and their faculty guide.
 
 ## 🛠️ Technologies Used
@@ -104,13 +103,13 @@ FOOD_HABITS-CSP_PROJECT_AIML-C/
 git clone https://github.com/chandrababu07/FOOD_HABITS-CSP_PROJECT_AIML-C.git
 ```
 
-2. Navigate to the project folder:
+2 . Navigate to the project folder:
 
 ```bash
 cd FOOD_HABITS-CSP_PROJECT_AIML-C
 ```
 
-3. Open `index.html` in your web browser.
+3 . Open `index.html` in your web browser.
 
 Alternatively, open the project folder in Visual Studio Code and use the Live Server extension.
 
@@ -118,7 +117,7 @@ Alternatively, open the project folder in Visual Studio Code and use the Live Se
 
 **Visit the Project Website:**
 
-https://chandrababu07.github.io/FOOD_HABITS-CSP_PROJECT_AIML-C/
+<https://chandrababu07.github.io/FOOD_HABITS-CSP_PROJECT_AIML-C/>
 
 ## 🎓 Learning Outcomes
 
@@ -131,7 +130,7 @@ https://chandrababu07.github.io/FOOD_HABITS-CSP_PROJECT_AIML-C/
 
 ## 👨‍💻 Project Contributors
 
-**B.Tech – Artificial Intelligence and Machine Learning**
+ B.Tech – Artificial Intelligence and Machine Learning
 
 Sree Venkateswara College of Engineering
 
@@ -145,4 +144,4 @@ We sincerely thank the residents of Vidavalur Village, our faculty guide, and Sr
 
 ⭐ If you find this project useful, consider giving this repository a star!
 
-**Made with ❤️ for a healthier community.**
+Made with ❤️ for a healthier community.
